@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FaceGuard Attendance",
+  "description": "AI-powered facial recognition attendance system using Gemini 2.5 Flash for real-time verification and LocalStorage for data management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
