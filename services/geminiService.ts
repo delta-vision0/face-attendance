@@ -11,7 +11,7 @@ export const isGeminiConfigured = () => {
 // WARNING: Do NOT commit your API key to source control. Create a `.env` or use
 // environment variables for production. I'll help you switch to a proper
 // `.env`/Vite `import.meta.env` setup when you're ready.
-export const GEMINI_API_KEY = "AIzaSyB2fFLVACT1YeEF8f_3ZNmjKVKwdVSkW6A"; // <-- paste your key between the quotes
+export const GEMINI_API_KEY = "AIzaSyA2AjVG9nGj-NHOhuGNwbMGZibH23YiOdE"; // <-- paste your key between the quotes
 
 // Helper to strip data:image/png;base64, prefix
 const cleanBase64 = (b64: string) => b64.replace(/^data:image\/\w+;base64,/, "");
